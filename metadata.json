@@ -1,0 +1,6 @@
+{
+  "name": "SAFFRON",
+  "description": "Personal CEFR document-to-examination conversion platform and computer-based testing engine for Listening and Reading mock exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
